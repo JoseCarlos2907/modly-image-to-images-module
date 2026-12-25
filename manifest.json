@@ -3,14 +3,20 @@
   "id": "image-to-images-batch",
   "type": "process",
   "version": "1.0.0",
-  "inputs": [
-    { "name": "front", "type": "image", "required": true },
-    { "name": "back", "type": "image", "required": false },
-    { "name": "left", "type": "image", "required": false },
-    { "name": "right", "type": "image", "required": false }
-  ],
-  "outputs": [
-    { "name": "images", "type": "images" }
-  ],
-  "entrypoint": "processor.js"
+  "entrypoint": "processor.js",
+  "nodes": [
+    {
+      "id": "image-to-images-batch",
+      "name": "Image to Images Batch",
+      "inputs": [
+        { "name": "front", "type": "image", "required": true },
+        { "name": "back", "type": "image", "required": false },
+        { "name": "left", "type": "image", "required": false },
+        { "name": "right", "type": "image", "required": false }
+      ],
+      "outputs": [
+        { "name": "images", "type": "images" }
+      ]
+    }
+  ]
 }

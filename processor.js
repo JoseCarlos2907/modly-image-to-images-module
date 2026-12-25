@@ -1,9 +1,6 @@
-export default async function process(inputs) {
-  const images = [];
-  for (const key of ["front", "back", "left", "right"]) {
-    if (inputs && inputs[key] != null) {
-      images.push(inputs[key]);
-    }
+module.exports = async function (input) {
+  if (Array.isArray(input)) {
+    return input;
   }
-  return { images };
-}
+  return [input];
+};

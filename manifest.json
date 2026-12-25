@@ -12,5 +12,5 @@
   "outputs": [
     { "name": "images", "type": "images" }
   ],
-  "entrypoint": "processor.py"
+  "entrypoint": "processor.js"
 }
